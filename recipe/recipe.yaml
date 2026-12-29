@@ -1,5 +1,5 @@
 context:
-  version: "0.2.1"
+  version: "0.2.2"
   python_min: "3.12"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/landspark/IsoBase/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 2d5eb96a68b64b68b20def6d6d510404ce8d985c70fd49fca643e5e3511d265e
+  sha256: 95785504c2aaf15650989eb328667ed767ac98b63ae1dcef592615c1e7be558c
 
 build:
   noarch: python
